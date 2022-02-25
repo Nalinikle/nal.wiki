@@ -5,6 +5,8 @@ Introduction
 Table
 
 | Sr no| Names|
-|______|______|
-|1-----|--nal--|
+
+|------|------|
+
+|1.|nal|
 

@@ -4,5 +4,6 @@ Introduction
 ## section1.1
 Table
 
- Sr no! Names! 
+| Sr no| Names|
+|______|______|
 
